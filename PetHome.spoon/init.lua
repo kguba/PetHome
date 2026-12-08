@@ -37,7 +37,7 @@ obj.walkSeconds = 2.0
 --- PetHome.appNames
 --- Variable
 --- Exact app names or bundle IDs that host the pet window.
-obj.appNames = { "ChatGPT", "Codex" }
+obj.appNames = { "com.openai.codex", "com.openai.chat", "ChatGPT", "ChatGPTHelper", "Codex" }
 
 --- PetHome.maxPetSize
 --- Variable
@@ -267,6 +267,11 @@ end
 --- Starts watching the pet.
 function obj:start()
   self:_validate()
+  -- Without Accessibility permission Hammerspoon cannot see or move windows.
+  if not hs.accessibilityState(true) then
+    log.w("Accessibility permission missing")
+    hs.alert.show("PetHome: allow Hammerspoon under System Settings > Privacy & Security > Accessibility", 6)
+  end
   self._basketImg = nil
   self._lastTouch = hs.timer.secondsSinceEpoch()
   if self._timer then self._timer:stop() end
