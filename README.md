@@ -2,7 +2,7 @@
   <img src="PetHome.spoon/basket.png" width="260" alt="A cozy wicker pet basket">
 </p>
 
-<h1 align="center">PetHome 🧺</h1>
+<h1 align="center">PetHome</h1>
 
 <p align="center">
   Your ChatGPT desktop pet wanders back to its basket when you leave it alone.
@@ -12,9 +12,9 @@
 
 When you leave the floating pet from the ChatGPT desktop app alone for **30 seconds** (no hovering, no dragging), it walks back to its home spot on your Mac. A cozy basket sits there for it.
 
-- 🏠 Pick the home spot with one hotkey. No coordinates to type.
-- ⏱️ Choose the idle time, basket size and basket image (bring your own!).
-- 🔒 No network, no telemetry, no shell commands. About 300 lines of readable Lua. See [Security](#-security).
+- Pick the home spot with one hotkey. No coordinates to type.
+- Choose the idle time, basket size and basket image (bring your own!).
+- No network, no telemetry, no shell commands. About 300 lines of readable Lua. See [Security](#security).
 
 > PetHome is a community project. It is **not affiliated with or endorsed by OpenAI.** "ChatGPT" is a trademark of OpenAI.
 
@@ -46,7 +46,7 @@ The installer copies the Spoon to `~/.hammerspoon/Spoons/`. It also adds a clear
 
 **3. Reload Hammerspoon.** Click the menu bar icon, then **Reload Config**.
 
-**4. Set the home spot.** Drag your pet to where it should live and press **⌃⌥⌘H**. Done! 🎉
+**4. Set the home spot.** Drag your pet to where it should live and press **⌃⌥⌘H**. Done!
 
 ## Hotkeys
 
@@ -101,7 +101,7 @@ bash uninstall.sh
 
 This removes the Spoon and the PetHome block from your `init.lua`, and backs up the file first.
 
-## 🔒 Security
+## Security
 
 PetHome is built to be easy to audit:
 
