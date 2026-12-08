@@ -241,7 +241,7 @@ function obj:setHomeHere()
   if not win then return hs.alert.show("PetHome: no pet window found") end
   local tl = win:topLeft()
   hs.settings.set(SETTINGS_KEY, { x = tl.x, y = tl.y })
-  hs.alert.show("PetHome: new home saved 🧺")
+  hs.alert.show("PetHome: new home saved")
   self:_tick()
 end
 
